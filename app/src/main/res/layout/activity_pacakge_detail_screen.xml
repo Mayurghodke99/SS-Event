@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="15dp"
+    tools:context=".PacakgeDetailScreen">
+
+    <TextView
+        android:id="@+id/packageTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="30dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true"
+        android:textColor="@color/Darktone"
+        android:textStyle="bold"
+        android:text="Pacakage name"/>
+
+    <com.denzcoskun.imageslider.ImageSlider
+        android:id="@+id/pacakgeimage"
+        android:layout_below="@id/packageTitle"
+        android:elevation="7dp"
+        app:iss_auto_cycle="true"
+        app:iss_delay="0"
+        app:iss_period="3000"
+        app:iss_corner_radius="10"
+        android:layout_width="match_parent"
+        android:layout_height="225dp"
+        app:iss_placeholder="@color/Cream"
+        app:iss_error_image="@color/Darktone"/>
+
+
+    <LinearLayout
+        android:id="@+id/Size"
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:layout_below="@id/pacakgeimage"
+        android:layout_height="wrap_content">
+        <TextView
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:textSize="25dp"
+
+            android:layout_alignParentStart="true"
+            android:textColor="@color/Darktone"
+            android:textStyle="bold"
+            android:text="Size / Quantity:" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/QuntyContainer"
+                android:padding="7dp"
+
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:id="@+id/CartQuntantiy"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:letterSpacing="0.1"
+                    android:text="10"
+                    android:textColor="@color/Darktone"
+                    android:textSize="25dp"
+                    android:textStyle="bold" />
+                <TextView
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:letterSpacing="0.1"
+                    android:text=" Qty"
+                    android:textColor="@color/Lightone"
+                    android:textSize="20dp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+            <LinearLayout
+
+                android:padding="7dp"
+                android:id="@+id/SizeContiatner"
+                android:layout_width="wrap_content"
+
+
+                android:layout_height="wrap_content">
+                <TextView
+                    android:id="@+id/CartSizeX"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:letterSpacing="0.1"
+                    android:text="10"
+                    android:textColor="@color/Darktone"
+                    android:textSize="25dp"
+                    android:textStyle="bold" />
+                <TextView
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:letterSpacing="0.1"
+                    android:text=" .ft"
+                    android:textColor="@color/Lightone"
+                    android:textSize="20dp"
+                    android:textStyle="bold" />
+
+                <TextView
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:letterSpacing="0.1"
+                    android:text=" X "
+                    android:textColor="@color/Darktone"
+                    android:textSize="30dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/CartSizeY"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:letterSpacing="0.1"
+                    android:text="10"
+                    android:textColor="@color/Darktone"
+                    android:textSize="25dp"
+                    android:textStyle="bold" />
+                <TextView
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:letterSpacing="0.1"
+                    android:text=" .ft"
+                    android:textColor="@color/Lightone"
+                    android:textSize="20dp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+
+        <TextView
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:textSize="25dp"
+
+            android:layout_alignParentStart="true"
+            android:textColor="@color/Darktone"
+            android:textStyle="bold"
+            android:text="Price :" />
+
+        <TextView
+            android:id="@+id/pacakgefinalprice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="7dp"
+
+            android:textSize="25dp"
+            android:letterSpacing="0.1"
+
+            android:layout_alignParentStart="true"
+            android:textColor="@color/Darktone"
+            android:textStyle="bold"
+            android:text="$ 1341441" />
+
+        <TextView
+            android:id="@+id/disctextview"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Discp :"
+            android:layout_marginVertical="10dp"
+            android:textColor="@color/Darktone"
+            android:textSize="25dp"
+            android:textStyle="bold" />
+        <ListView
+            android:id="@+id/discpList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            />
+
+
+    </LinearLayout>
+
+
+
+    <com.ncorti.slidetoact.SlideToActView
+        app:inner_color="@color/Darktone"
+        android:layout_alignParentBottom="true"
+        app:outer_color="@color/Cream"
+        app:border_radius="10dp"
+        app:slider_icon="@drawable/baseline_add_shopping_cart_24"
+        app:slider_icon_color="@color/Cream"
+        app:bump_vibration="50"
+        app:slider_height="60dp"
+        android:id="@+id/SliderCart"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        app:text="Add to cart"
+        app:text_color="@color/Darktone"/>
+
+
+
+
+
+
+
+</RelativeLayout>

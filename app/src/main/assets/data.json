@@ -1,0 +1,48 @@
+[{"EVENT_TYPE": "BirthDay",
+  "PACAKAGE": [{"NAME": "Samll Birthday","IMAGE_URL": "http","BASE_PRICE":100 ,"DISCP": ["Best for 15-25 people","Include Stage 10X10ft","Include Stage Lighitng"],"IsQUANTITY":false,"IsSize": false},
+    {"NAME": "Mid Birthday","IMAGE_URL": "http","BASE_PRICE":500 ,"DISCP": ["Best for 40-60 people","Include Stage 12X12ft","Stage Lighting","Music Systtem","Dinenr Set"],"IsQUANTITY":false,"IsSize": false },
+    {"NAME": "Large Birthday","IMAGE_URL": "http","BASE_PRICE":1500 ,"DISCP": ["Best for 75-100 people","Include Stage 15X15ft","Stage Lighting","Music System","Dinenr Set","FireCrackers"],"IsQUANTITY":false,"IsSize": false }
+  ]},
+  {"EVENT_TYPE": "Halad",
+    "PACAKAGE": [{"NAME": "Chair","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":true,"IsSize": false},
+      {"NAME": "Statge","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":false,"IsSize": true },
+      {"NAME": "Something","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":false,"IsSize": false }
+    ]},
+  {"EVENT_TYPE": "Lagn",
+    "PACAKAGE": [{"NAME": "Chair","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":true,"IsSize": false},
+      {"NAME": "Statge","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":false,"IsSize": true },
+      {"NAME": "Something","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":false,"IsSize": false }
+    ]},
+  {"EVENT_TYPE": "Satya-Narayan",
+    "PACAKAGE": [{"NAME": "Chair","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":true,"IsSize": false},
+      {"NAME": "Statge","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":false,"IsSize": true },
+      {"NAME": "Something","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":false,"IsSize": false }
+    ]},
+  {"EVENT_TYPE": "Baby Shower",
+    "PACAKAGE": [{"NAME": "Chair","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":true,"IsSize": false},
+      {"NAME": "Statge","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":false,"IsSize": true },
+      {"NAME": "Something","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":false,"IsSize": false }
+    ]},
+  {"EVENT_TYPE": "Festival",
+    "PACAKAGE": [{"NAME": "Ganpati","IMAGE_URL": "https://i.pinimg.com/enabled/564x/1b/ec/a3/1beca3181bb045d93cac8d6aa3a9a004.jpg","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":true,"IsSize": false},
+      {"NAME": "Durga Pooja","IMAGE_URL": "https://i.pinimg.com/enabled/564x/25/d8/f8/25d8f876d4d1d8325c49da56f730cc55.jpg","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":false,"IsSize": true },
+      {"NAME": "Something","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":false,"IsSize": false }
+    ]},
+  {"EVENT_TYPE": "Other",
+    "PACAKAGE": [{"NAME": "Chair","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":true,"IsSize": false},
+      {"NAME": "Statge","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":false,"IsSize": true },
+      {"NAME": "Something","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":false,"IsSize": false }
+    ]},
+
+  {"EVENT_TYPE": "Indivisiual",
+    "PACAKAGE": [{"NAME": "Chair","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":true,"IsSize": false},
+      {"NAME": "Statge","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":false,"IsSize": true },
+      {"NAME": "Something","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":false,"IsSize": false }
+    ]},
+  {"EVENT_TYPE": "Custom",
+    "PACAKAGE": [{"NAME": "Chair","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":true,"IsSize": false},
+      {"NAME": "Statge","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":false,"IsSize": true },
+      {"NAME": "Something","IMAGE_URL": "http","BASE_PRICE":10 ,"DISCP": ["first point","second point","third point"],"IsQUANTITY":false,"IsSize": false }
+    ]}
+
+]

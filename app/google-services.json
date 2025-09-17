@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "882216531688",
+    "firebase_url": "https://eventmangment-8cb2b-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "eventmangment-8cb2b",
+    "storage_bucket": "eventmangment-8cb2b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:882216531688:android:48d29d1c80e0c8b88fbb5d",
+        "android_client_info": {
+          "package_name": "com.example.ssevent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-ia75jo4jimvSKbnGBmANlGl1noLoiEg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
